@@ -4,6 +4,7 @@
 BASE_URL="https://api.hfs.purdue.edu/menus/v2/locations"
 COURTS=("Earhart" "Ford" "Hillenbrand" "Wiley" "Windsor")
 DAY="2026-11-30"
+NOW=$(date +%H:%M:%S)
 
 for COURT in "${COURTS[@]}"; do
     echo ""
@@ -14,6 +15,9 @@ for COURT in "${COURTS[@]}"; do
 	continue
     fi
 	
-    echo "$RESPONSE" | jq -r '.Meals[]? | 
-        "\(.Name): \(.Status) - \(.Hours.StartTime) to \(.Hours.EndTime)"'
+    echo "$RESPONSE" | jq -r --arg now "$NOW" '
+        .Meals[]? |
+        select(.Hours.StartTime != null and .Hours.EndTime != null) |
+        select(.Hours.EndTime >  $now) |
+        "\(.Name): \(.Status) - \(.Hours.StartTime) to \(.Hours.EndTime)" '
 done
