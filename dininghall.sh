@@ -14,5 +14,6 @@ for COURT in "${COURTS[@]}"; do
 	continue
     fi
 	
-    echo "$RESPONSE" | jq -r '.Meals[]? | .Name'
+    echo "$RESPONSE" | jq -r '.Meals[]? | 
+        "\(.Name): \(.Status) - \(.Hours.StartTime) to \(.Hours.EndTime)"'
 done
