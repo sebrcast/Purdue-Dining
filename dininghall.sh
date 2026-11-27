@@ -2,7 +2,17 @@
 # dininghall.sh - fetch the Purdue dining court menus
 
 BASE_URL="https://api.hfs.purdue.edu/menus/v2/locations"
-COURT="Earhart"
-DAY=$(date +%F)
+COURTS=("Earhart" "Ford" "Hillenbrand" "Wiley" "Windsor")
+DAY="2026-11-30"
 
-curl -fsS --max-time 10 "$BASE_URL/$COURT/$DAY"
+for COURT in "${COURTS[@]}"; do
+    echo ""
+    echo "===== Checking $COURT ====="
+    RESPONSE=$(curl -fsS --max-time 10 "$BASE_URL/$COURT/$DAY")
+    if [ $? -ne 0 ]; then
+        echo "Unable to retrieve menu"
+	continue
+    fi
+	
+    echo "$RESPONSE" | jq -r '.Meals[]? | .Name'
+done
