@@ -19,5 +19,9 @@ for COURT in "${COURTS[@]}"; do
         .Meals[]? |
         select(.Hours.StartTime != null and .Hours.EndTime != null) |
         select(.Hours.EndTime >  $now) |
-        "\(.Name): \(.Status) - \(.Hours.StartTime) to \(.Hours.EndTime)" '
+        if .Hours.StartTime <= $now then
+            "\(.Name): OPEN"
+        else
+            "\(.Name): UPCOMING - Opens at \(.Hours.StartTime)"
+        end'
 done
