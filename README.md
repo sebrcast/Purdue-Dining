@@ -31,29 +31,118 @@ chmod +x dininghall.sh
 ./dininghall.sh
 ```
 Example:
-Purdue Dining - Saturday, November 28, 2026, 12:27
+Purdue Dining - Saturday, November 28, 2026, 14:25
 
 ===== Checking Earhart =====
-Lunch: OPEN
-Dinner: UPCOMING - Opens at 17:00:00
+Dinner: UPCOMING - opens at 17:00
 
 ===== Checking Ford =====
-Lunch: OPEN
-Dinner: UPCOMING - Opens at 17:00:00
+Dinner: UPCOMING - opens at 17:00
 
 ===== Checking Hillenbrand =====
-Lunch: OPEN
-Late Lunch: UPCOMING - Opens at 14:00:00
-Dinner: UPCOMING - Opens at 17:00:00
+Late Lunch: OPEN until 17:00
+ SafeBytes - Top 9 Free:
+   - Chicken Thighs with Princess Rub
+   - Roasted Garlic Herb Fingerling Potatoes
+   - Roasted Brussels Sprouts
+   - Allergy Free Mixed Fruit Crisp
+ Clickbait:
+   - Rotini
+   - Marinara Sauce
+   - GF Alfredo Sauce
+   - Crushed Red Pepper
+   - Grated Parmesan Cheese
+   - Garlic and Herb Breadstick
+   - Cheese Sauce
+ Power Up:
+   - Greek Mozzarella Fish
+   - Vegan Pub Fried Fish
+   - Roasted Brussels Sprouts
+ Cookie Cache:
+   - Cran & Blueberry White Choc Chip Cookie
+   - Strawberry Rhubarb Pie
+   - Fudge Ribbon Cake
+ Bit by Bit:
+   - Sandwich Toppers
+   - Hamburger Bun
+   - Spicy Breaded Chicken Breast
+   - Bread and Butter Pickle
+   - Hot Honey Sauce
+   - Sriracha Coleslaw
+   - Crinkle Cut Fries
+ Data Crunch:
+   - Salad Bar
+   - Yogurt Bar
+   - Mango Cubes
+   - Peach Slices
+ Firewall:
+   - Pita Bread
+   - Halal Chicken Shawarma
+   - Shredded Lettuce
+   - Diced Tomatoes
+   - Diced Onion
+   - Crumbled Feta Cheese
+   - Garlic Hummus
+   - Tzatziki Sauce
+   - Kettle Potato Chips
+ By Request:
+   - Veggie Burger
+   - Vegetarian Chicken Nugget
+   - Vegan Shredded Mozzarella Cheese
+   - Homefree Chocolate Chip Cookie
+   - Italian Ice
+   - Homefree Chocolate Chip Brownie
+Dinner: UPCOMING - opens at 17:00
 
 ===== Checking Wiley =====
-Lunch: OPEN
-Dinner: UPCOMING - Opens at 17:00:00
+Dinner: UPCOMING - opens at 17:00
 
 ===== Checking Windsor =====
-Lunch: OPEN
-Late Lunch: UPCOMING - Opens at 14:00:00
-Dinner: UPCOMING - Opens at 17:00:00
+Late Lunch: OPEN until 17:00
+ Halal:
+   - Halal Buffalo Lime Chicken Thighs
+   - Roasted Sweet Whipped Potatoes
+   - Cheddar Jalapeno Cornbread
+   - Roasted Broccoli
+ Regent Grill:
+   - Breaded Pork Tenderloin
+   - Caramelized Onions
+   - Swiss Cheese
+   - Black Jack Burger Sauce
+   - Hamburger Bun
+   - Sandwich Toppers
+   - Cheddar Jalapeno Potato Nugget
+   - Creamy Coleslaw
+ Pasta Bar:
+   - Cheese Lasagna Rollup
+   - GF Alfredo Sauce
+   - Roasted Asparagus Cuts & Tips
+   - Pasta Bar
+ Chelsea Garden:
+   - Watermelon Slices
+   - Blueberries
+   - Salad Bar
+ Grain Central Station:
+   - Elote Quinoa Salad
+   - Rotini Pasta Salad
+ Abby Road Deli:
+   - Garlic Hummus
+   - Deli Bar
+ Devonshire Way:
+   - Browned Butter Blueberry Cobbler
+   - Coconut Cream Pie
+   - Snickerdoodle Cookie
+ By Request:
+   - Italian Ice
+   - Homefree Chocolate Chip Cookie
+   - Homefree Chocolate Chip Brownie
+   - GF White Bread
+   - GF Hamburger Bun
+   - Vegetarian Burger
+   - Vegan Shredded Mozzarella Cheese
+   - Vanilla Soy Milk
+   - Chocolate Soy Milk
+Dinner: UPCOMING - opens at 17:00
 ## Roadmap
 
 - [ ] Dietary Restriction support
