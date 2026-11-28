@@ -13,11 +13,12 @@ Uses curl in order to get data from the Purdue dining hall API. Which it then us
 ## Tech Stack
 
 - **Language:** Bash
-- **Libraries:** 
 - **External tools:** curl, Purdue HFS dining API, jq, date
 
 ## Setup
-Requires 'curl' and 'jq'. On macOS, install jq wiht 'brew install jq'.
+
+Requires `curl` and `jq`. On macOS, install jq with `brew install jq`.
+
 ```bash
 git clone https://github.com/sebrcast/Purdue-Dining
 cd Purdue-Dining
@@ -29,3 +30,35 @@ chmod +x dininghall.sh
 ```bash
 ./dininghall.sh
 ```
+Example:
+Purdue Dining - Saturday, November 28, 2026, 12:27
+
+===== Checking Earhart =====
+Lunch: OPEN
+Dinner: UPCOMING - Opens at 17:00:00
+
+===== Checking Ford =====
+Lunch: OPEN
+Dinner: UPCOMING - Opens at 17:00:00
+
+===== Checking Hillenbrand =====
+Lunch: OPEN
+Late Lunch: UPCOMING - Opens at 14:00:00
+Dinner: UPCOMING - Opens at 17:00:00
+
+===== Checking Wiley =====
+Lunch: OPEN
+Dinner: UPCOMING - Opens at 17:00:00
+
+===== Checking Windsor =====
+Lunch: OPEN
+Late Lunch: UPCOMING - Opens at 14:00:00
+Dinner: UPCOMING - Opens at 17:00:00
+## Roadmap
+
+- [ ] Dietary Restriction support
+- [ ] Macro counting
+
+## Author
+
+Sebastian Casteel ([@sebrcast](https://github.com/sebrcast))
