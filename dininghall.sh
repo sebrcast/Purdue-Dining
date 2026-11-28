@@ -5,7 +5,7 @@ if ! command -v curl > /dev/null 2>&1; then
     echo "Error: curl is required but not installed." >&2
     exit 1
 fi
-if ! command -v jq > /dev/null 2>&1: then
+if ! command -v jq > /dev/null 2>&1; then
     echo "Error: jq is required but not installed." >&2
     exit 1
 fi
