@@ -145,6 +145,7 @@ Late Lunch: OPEN until 17:00
 Dinner: UPCOMING - opens at 17:00
 ## Roadmap
 
+- [x] Meal output
 - [ ] Dietary Restriction support
 - [ ] Macro counting
 
