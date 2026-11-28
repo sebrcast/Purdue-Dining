@@ -7,7 +7,7 @@ if ! command -v curl > /dev/null 2>&1; then
 fi
 BASE_URL="https://api.hfs.purdue.edu/menus/v2/locations"
 COURTS=("Earhart" "Ford" "Hillenbrand" "Wiley" "Windsor")
-DAY="date +%F"
+DAY=$(date +%F)
 NOW=$(date +%H:%M:%S)
 
 for COURT in "${COURTS[@]}"; do
