@@ -1,9 +1,13 @@
 #!/usr/bin/env bash
 # dininghall.sh - fetch the Purdue dining court menus
 
+if ! command -v curl > /dev/null 2>&1; then
+    echo "Error: curl is required but not installed." >&2
+    exit 1
+fi
 BASE_URL="https://api.hfs.purdue.edu/menus/v2/locations"
 COURTS=("Earhart" "Ford" "Hillenbrand" "Wiley" "Windsor")
-DAY="2026-11-30"
+DAY="date +%F"
 NOW=$(date +%H:%M:%S)
 
 for COURT in "${COURTS[@]}"; do
